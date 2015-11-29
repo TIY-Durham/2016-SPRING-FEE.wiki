@@ -4,9 +4,7 @@ If you're brand new to the Mac, you're probably already getting a bit confused b
 
 There's [a great support article on Apple.com called _Mac Basics_](https://www.apple.com/support/macbasics/) to get you started. The nearest Apple store also offers [_free_ "About Your Mac" classes](https://www.apple.com/retail/learn/). If you're _so_ new to Mac that you don't even have one yet, please [get one that matches these specs](http://theironyard.com/courses/faq/#computers), which is a fairly large, easily hittable target range.
 
-_**Make sure you're up-to-date on the OS version before class starts.**_
-
-However, I _don't_ recommend upgrading in the middle of class.
+_**Make sure you're up-to-date on the OS version before class starts!**_ However, I _don't_ recommend upgrading in the middle of class.
 
 ### Mavis Beacon Teaches... Programming
 
