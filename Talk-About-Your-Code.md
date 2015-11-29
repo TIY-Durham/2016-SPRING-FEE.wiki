@@ -1,4 +1,4 @@
-Talking activates different neural pathways that typing... or even hand-writing, for that matter... and it's valuable to engage as many of those different pathways as possible towards solving a difficult problem. Neuroscience aside, there are also some very practical and social reasons to talk about your code with others, even non-technical family or friends.
+Talking activates different neural pathways than typing... or even hand-writing, for that matter... and it's valuable to engage as many of those different pathways as possible towards solving a difficult problem. Neuroscience aside, there are also some very practical and social reasons to talk about your code with others, even non-technical family or friends.
 
 ### Your typos are hard to find...
 
